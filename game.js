@@ -1,6 +1,6 @@
 'use strict';
 // Ubah nilai ini untuk tugas modifikasi. Tidak perlu npm atau proses build.
-const CONFIG={duration:60,speed:430,spawnEvery:0.60,meteorChance:0.24,starScore:10};
+const CONFIG={duration:60,speed:430,spawnEvery:0.45,meteorChance:0.40,starScore:10};
 const canvas=document.querySelector('#game'),ctx=canvas.getContext('2d');
 const hud={score:document.querySelector('#score'),lives:document.querySelector('#lives'),time:document.querySelector('#time'),status:document.querySelector('#status'),start:document.querySelector('#start')};
 const starImage=new Image();starImage.src='./assets/star.svg';
